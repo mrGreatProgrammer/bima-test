@@ -1,0 +1,38 @@
+{
+  "langs": {
+    "ru": "Русӣ",
+    "en": "Англисӣ",
+    "tj": "Тоҷикӣ"
+  },
+  "headerTop": {
+    "clients": "Ба мизоҷон",
+    "bussiness": "Бизнес",
+    "partners": "Ёрӣ",
+    "insurance_case": "Ҳолати суғуртавӣ",
+    "offices": "Идораҳо",
+    "call": "Занг задан"
+  },
+  "category": {
+    "shield": "Ҳодисаи суғуртавӣ",
+    "wheel": "Тафтиши полис",
+    "tumbler": "Фаъол намудани полис  "
+  },
+  "popular_products": "Маҳсулоти маъмул",
+  "box": "Қуттигӣ",
+  "buy": "Харидан",
+  "more": "Муфасал",
+  "our_partners": "Шарикони мо",
+  "form": {
+    "contact_us": "Тамос бо мо",
+    "submit": "Сабт",
+    "user_name": "Номи шумо",
+    "email": "E-mail",
+    "comments": "Камментарий",
+    "errors": {
+      "something_went_wrong": "Failed to submit the form. Please try again."
+    }
+  },
+  "footer":{
+    "download_app": "Барномаро гирифтан"
+  }
+}

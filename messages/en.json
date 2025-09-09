@@ -1,0 +1,38 @@
+{
+  "langs": {
+    "ru": "Russian",
+    "en": "English",
+    "tj": "Tajik"
+  },
+  "headerTop": {
+    "clients": "Clients",
+    "bussiness": "Bussiness",
+    "partners": "Partners",
+    "insurance_case": "Insurance case",
+    "offices": "Offices",
+    "call": "Call"
+  },
+  "category": {
+    "shield": "Insurance event",
+    "wheel": "Check policy",
+    "tumbler": "Activate policy"
+  },
+  "popular_products": "Popular products",
+  "box": "Boxed",
+  "buy": "Buy",
+  "more": "Learn more",
+  "our_partners": "Our partners",
+  "form": {
+    "contact_us": "Contact us",
+    "submit": "Submit",
+    "user_name": "Your Name",
+    "email": "E-mail",
+    "comments": "Comments",
+    "errors": {
+      "something_went_wrong": "Failed to submit the form. Please try again."
+    }
+  },
+  "footer": {
+    "download_app": "Download The App"
+  }
+}
