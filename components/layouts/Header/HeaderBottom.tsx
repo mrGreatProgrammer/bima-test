@@ -1,12 +1,8 @@
 import React from "react";
 import Link from "next/link";
 
-const HeaderBottom = async ({ locale }: { locale: string }) => {
-  const headerData = await fetch(`https://scm.tias.bima.tj/api/headers/${1}`, {
-    headers: { "Accept-Language": locale },
-  });
-
-  const data = await headerData.json();
+const HeaderBottom = ({data}:{data:any[]}) => {
+  
 
   return (
     <div className="container mx-auto flex flex-row items-center justify-between border-t py-3">

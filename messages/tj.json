@@ -10,7 +10,9 @@
     "partners": "Ёрӣ",
     "insurance_case": "Ҳолати суғуртавӣ",
     "offices": "Идораҳо",
-    "call": "Занг задан"
+    "call": "Занг задан",
+    "vacancy": "Вазифаҳо",
+    "blog": "Блог"
   },
   "category": {
     "shield": "Ҳодисаи суғуртавӣ",
@@ -32,7 +34,12 @@
       "something_went_wrong": "Failed to submit the form. Please try again."
     }
   },
-  "footer":{
+  "footer": {
     "download_app": "Барномаро гирифтан"
+  },
+  "notFound": {
+    "page_not_found": "Page Not Found",
+    "could_not_find_requested_resource": "Could not find requested resource",
+    "return_home": "Return home"
   }
 }

@@ -45,7 +45,7 @@ const ChangeLanguage = () => {
             height={24}
             className="rounded"
           />
-          {t("ru")}
+          <span>{t("ru")}</span>
         </SelectItem>
         <SelectItem value={"en"}>
           <Image
@@ -55,7 +55,7 @@ const ChangeLanguage = () => {
             height={24}
             className="rounded"
           />
-          {t("en")}
+          <span>{t("en")}</span>
         </SelectItem>
         <SelectItem value={"tj"}>
           <Image
@@ -65,7 +65,7 @@ const ChangeLanguage = () => {
             height={24}
             className="rounded"
           />
-          {t("tj")}
+          <span>{t("tj")}</span>
         </SelectItem>
       </SelectContent>
     </Select>

@@ -10,7 +10,9 @@
     "partners": "Partners",
     "insurance_case": "Insurance case",
     "offices": "Offices",
-    "call": "Call"
+    "call": "Call",
+    "vacancy": "Vacancies",
+    "blog": "Blog"
   },
   "category": {
     "shield": "Insurance event",
@@ -34,5 +36,10 @@
   },
   "footer": {
     "download_app": "Download The App"
+  },
+  "notFound": {
+    "page_not_found": "Page Not Found",
+    "could_not_find_requested_resource": "Could   not find requested resource",
+    "return_home": "Return home"
   }
 }

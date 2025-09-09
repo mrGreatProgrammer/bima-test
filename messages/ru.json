@@ -10,7 +10,9 @@
     "partners": "Партнерам",
     "insurance_case": "Страховой случай",
     "offices": "Офисы",
-    "call": "Позвонить"
+    "call": "Позвонить",
+    "vacancy": "Вакансии",
+    "blog": "Блог"
   },
   "category": {
     "shield": "Страховой случай",
@@ -34,5 +36,10 @@
   },
   "footer":{
     "download_app": "Скачать Приложение"
+  },
+  "notFound": {
+    "page_not_found": "Страница не найдено!",
+    "could_not_find_requested_resource": "Не удалось найти запрошенный ресурс",
+    "return_home": "Вернуться на главную"
   }
 }
