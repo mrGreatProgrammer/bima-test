@@ -4,6 +4,12 @@ import { getLocale, getTranslations } from "next-intl/server";
 import Logo from "@/components/ui/logo";
 import Link from "next/link";
 import { Mail, MapPin, Smartphone } from "lucide-react";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 const Footer = async () => {
   const locale = await getLocale();
@@ -129,7 +135,7 @@ const Footer = async () => {
           </ul>
         </div>
         {nextSections?.map((n) => (
-          <div className="text-[#d9dbe1]" key={n.category}>
+          <div className="text-[#d9dbe1] hidden lg:block" key={n.category}>
             <h6 className="mb-5 text-lg">{n.category}</h6>
             <ul>
               {n.results.map((item: any) => (
@@ -144,7 +150,7 @@ const Footer = async () => {
             </ul>
           </div>
         ))}
-        <div className="text-[#d9dbe1]">
+        <div className="text-[#d9dbe1] hidden lg:block">
           <h6 className="mb-5 text-lg">{t("form.contact_us")}</h6>
           <ul>
             {contactUs.map((item: any) => (
@@ -155,6 +161,46 @@ const Footer = async () => {
               </li>
             ))}
           </ul>
+        </div>
+        <Accordion type="single" collapsible className="lg:hidden text-white mt-12">
+          {nextSections?.map((n) => (
+            <AccordionItem value={n.category}>
+              <AccordionTrigger>{n.category}</AccordionTrigger>
+              <AccordionContent>
+                <ul>
+                  {n.results.map((item: any) => (
+                    <li key={item.id} className="mt-4 text-sm">
+                      {item.link ? (
+                        <Link href={item.link}>{item.title}</Link>
+                      ) : (
+                        item.title
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </AccordionContent>
+            </AccordionItem>
+          ))}
+          <AccordionItem value={"contact"}>
+            <AccordionTrigger>{t("form.contact_us")}</AccordionTrigger>
+            <AccordionContent>
+              <ul>
+                {contactUs.map((item: any) => (
+                  <li key={item.id} className="mt-4 text-sm">
+                    <a className="flex flex-row items-center" href={item.link}>
+                      {item.img} {item.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </AccordionContent>
+          </AccordionItem>
+        </Accordion>
+      </div>
+      <div className="text-white bg-black text-xs">
+        <div className="flex flex-row justify-between py-1 container mx-auto">
+          <p>© BIMA Insurance 2021-2025 All rights reserved</p>
+          <p>powered by AISWARE</p>
         </div>
       </div>
     </footer>

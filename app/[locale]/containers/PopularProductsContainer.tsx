@@ -19,12 +19,12 @@ const PopularProductsContainer = async () => {
       <Link href={"/boxes"}>
         <h3 className="text-3xl font-semibold mb-5">{t("popular_products")}</h3>
       </Link>
-      <div className="grid grid-cols-3 gap-8">
+      <div className="grid grid-cols-2 lg:grid-cols-3 gap-8">
         {data.data?.map((p, index) => {
           if (p.id) {
             // const isWide = index === 0 || (index > 0 && (index + 1) % 6 === 0);
             const isWide = index % 5 === 0; // 0, 5, 10, 15...
-            const layoutClasses = isWide ? "col-span-2" : "";
+            const layoutClasses = isWide ? "lg:col-span-2 flex-col-reverse lg:flex-row justify-between" : "flex-col-reverse";
             return <ProductCard {...p} key={p.id} className={layoutClasses} />;
           } else {
             return null;
