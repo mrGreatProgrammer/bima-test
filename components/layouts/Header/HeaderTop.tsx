@@ -18,7 +18,7 @@ const HeaderTop = async ({headerNav}:{headerNav:{id: number; title: string; link
           <ul className="flex flex-row items-center gap-8">
             {headerNav.map((e) => (
               <li key={e.id}>
-                <Link href={`${e.link}`}>{t(e.title)}</Link>
+                <Link className="hover:text-primary header__link after:bg-primary" href={`${e.link}`}>{t(e.title)}</Link>
               </li>
             ))}
           </ul>
@@ -28,11 +28,11 @@ const HeaderTop = async ({headerNav}:{headerNav:{id: number; title: string; link
         <Link className="text-primary" href={"/insurance_case"}>
           {t("insurance_case")}
         </Link>
-        <Link className="flex flex-row items-center" href={"/offices"}>
+        <Link className="flex flex-row items-center hover:text-primary" href={"/offices"}>
           <MapPin className="mr-1 size-4 text-primary" />
           {t("offices")}
         </Link>
-        <a className="flex flex-row items-center" href={"tell:+992911042544"}>
+        <a className="flex flex-row items-center hover:text-primary" href={"tell:+992911042544"}>
           <PhoneCall className="mr-1 size-4 text-primary" />
           5511
         </a>

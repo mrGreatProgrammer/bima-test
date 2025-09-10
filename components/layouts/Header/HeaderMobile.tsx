@@ -35,7 +35,7 @@ const HeaderMobile = async ({
               <Logo />
             </SheetTitle>
             <SheetDescription>
-              <div className="flex flex-col justify-between overflow-y-auto max-h-[90vh] pb-14" >
+              <div className="flex flex-col justify-between overflow-y-auto max-h-[90vh] pb-14">
                 <nav className=" pt-10">
                   <ul className="flex flex-col gap-8 border-b mb-5 pb-5">
                     {headerNav.map((e) => (
@@ -96,7 +96,7 @@ const HeaderMobile = async ({
       <Logo />
       <div className="flex flex-row items-center gap-4">
         <Button asChild>
-          <Link href={"/login"}>Войти</Link>
+          <Link href={"/login"}>{t("login")}</Link>
         </Button>
       </div>
     </div>

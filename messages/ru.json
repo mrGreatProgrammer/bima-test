@@ -12,7 +12,8 @@
     "offices": "Офисы",
     "call": "Позвонить",
     "vacancy": "Вакансии",
-    "blog": "Блог"
+    "blog": "Блог",
+    "login": "Войти"
   },
   "category": {
     "shield": "Страховой случай",
@@ -34,7 +35,7 @@
       "something_went_wrong": "Что-то пошло не так пожалуйста повторите позже!."
     }
   },
-  "footer":{
+  "footer": {
     "download_app": "Скачать Приложение"
   },
   "notFound": {

@@ -120,3 +120,19 @@
     @apply bg-background text-foreground;
   }
 }
+.header__link {
+  position: relative;
+}
+.header__link::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  transition: 0.8s;
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+}
+
+.header__link:hover.header__link::after {
+  width: 100%;
+}

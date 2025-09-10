@@ -21,7 +21,7 @@ const MainCarousel: React.FC<MainCarouselProps> = ({ mainData }) => {
   return (
     <div className="my-5" >
       <Carousel opts={{ loop: true }} 
-      // plugins={[Autoplay()]}
+      plugins={[Autoplay()]}
       >
         <CarouselContent>
           {mainData.map((e) => (

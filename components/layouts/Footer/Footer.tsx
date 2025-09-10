@@ -162,9 +162,13 @@ const Footer = async () => {
             ))}
           </ul>
         </div>
-        <Accordion type="single" collapsible className="lg:hidden text-white mt-12">
+        <Accordion
+          type="single"
+          collapsible
+          className="lg:hidden text-white mt-12"
+        >
           {nextSections?.map((n) => (
-            <AccordionItem value={n.category}>
+            <AccordionItem key={n.category} value={n.category}>
               <AccordionTrigger>{n.category}</AccordionTrigger>
               <AccordionContent>
                 <ul>
